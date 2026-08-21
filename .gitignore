@@ -1,0 +1,9 @@
+/node_modules
+.env
+   
+# OS/editor clutter 
+.DS_Store
+.vscode/
+   
+# logs (useful once you add real logging) 
+*.log
